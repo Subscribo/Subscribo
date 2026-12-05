@@ -1,5 +1,16 @@
 # Subscribo project
 
+## Important note
+
+This project is not actively developed nor maintained.
+It was developed in 2014-2015.
+
+## Notes on architecture
+
+Subscribo was designed as a modular (a set of Composer packages) client-server system for subscription management.
+
+## General
+
 Contains packages and other files for building Subscribo API backend as well as Subscribo Frontend servers
 
 ## Outline
